@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="3.1">
+  <work>
+    <work-title>White Canvas (Chorus 16 Bars)</work-title>
+  </work>
+  <identification>
+    <creator type="composer">学校法人Canvas みらいろ学園</creator>
+    <encoding>
+      <software>MusicXML Generator</software>
+    </encoding>
+  </identification>
+  <part-list>
+    <score-part id="P1">
+      <part-name>Vocal</part-name>
+    </score-part>
+    <score-part id="P2">
+      <part-name>Bass</part-name>
+    </score-part>
+    <score-part id="P3">
+      <part-name>Drum Set</part-name>
+    </score-part>
+  </part-list>
+  <!-- Part 1: Vocal (E-flat Major, BPM 98) -->
+  <part id="P1">
+    <!-- Bar 1: AbMaj7 -->
+    <measure number="1">
+      <attributes>
+        <divisions>4</divisions>
+        <key><fifths>-3</fifths></key>
+        <time><beats>4</beats><beat-type>4</beat-type></time>
+        <clef><sign>G</sign><line>2</line></clef>
+      </attributes>
+      <direction placement="above">
+        <direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>98</per-minute></metronome></direction-type>
+        <sound tempo="98"/>
+      </direction>
+      <harmony><root><root-step>A</root-step><root-alter>-1</root-alter></root><kind>major-seventh</kind></harmony>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>あ</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>る</text></lyric></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>け、</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>だれ</text></lyric></note>
+    </measure>
+    <!-- Bar 2: Bb7 -->
+    <measure number="2">
+      <harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind>dominant</kind></harmony>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>よ</text></lyric></note>
+      <note><pitch><step>F</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>り</text></lyric></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>ほこ</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>り</text></lyric></note>
+    </measure>
+    <!-- Bar 3: Gm7 -->
+    <measure number="3">
+      <harmony><root><root-step>G</root-step></root><kind>minor-seventh</kind></harmony>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>たか</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>く</text></lyric></note>
+      <note><rest/><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>まぶ</text></lyric></note>
+    </measure>
+    <!-- Bar 4: Cm7 -->
+    <measure number="4">
+      <harmony><root><root-step>C</root-step></root><kind>minor-seventh</kind></harmony>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>しい</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>ほど</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>に</text></lyric></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>この</text></lyric></note>
+    </measure>
+    <!-- Bar 5: Fm7 -->
+    <measure number="5">
+      <harmony><root><root-step>F</root-step></root><kind>minor-seventh</kind></harmony>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>White</text></lyric></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>Can-</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>vas</text></lyric></note>
+      <note><rest/><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <!-- Bar 6: Bb7 -->
+    <measure number="6">
+      <harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind>dominant</kind></harmony>
+      <note><pitch><step>F</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>か</text></lyric></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>こ</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>の</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>すべ</text></lyric></note>
+    </measure>
+    <!-- Bar 7: EbMaj7 -->
+    <measure number="7">
+      <harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind>major-seventh</kind></harmony>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><type>half</type><lyric><text>て</text></lyric></note>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>を</text></lyric></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>ぬり</text></lyric></note>
+    </measure>
+    <!-- Bar 8: Eb7 -->
+    <measure number="8">
+      <harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind>dominant</kind></harmony>
+      <note><pitch><step>D</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>かえ</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>て</text></lyric></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>8</duration><type>half</type><lyric><text>く</text></lyric></note>
+    </measure>
+    <!-- Bar 9: AbMaj7 -->
+    <measure number="9">
+      <harmony><root><root-step>A</root-step><root-alter>-1</root-alter></root><kind>major-seventh</kind></harmony>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>えが</text></lyric></note>
+      <note><pitch><step>F</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>け、</text></lyric></note>
+      <note><pitch><step>G</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>きみ</text></lyric></note>
+      <note><pitch><step>F</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>だけ</text></lyric></note>
+    </measure>
+    <!-- Bar 10: Bb7 -->
+    <measure number="10">
+      <harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind>dominant</kind></harmony>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>の</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>みら</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>いろ</text></lyric></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>を</text></lyric></note>
+    </measure>
+    <!-- Bar 11: Gm7 -->
+    <measure number="11">
+      <harmony><root><root-step>G</root-step></root><kind>minor-seventh</kind></harmony>
+      <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>No</text></lyric></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>Rules,</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>Just</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>Law.</text></lyric></note>
+    </measure>
+    <!-- Bar 12: Cm7 -->
+    <measure number="12">
+      <harmony><root><root-step>C</root-step></root><kind>minor-seventh</kind></harmony>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>No</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>Limit,</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>Just</text></lyric></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>Can-</text></lyric></note>
+    </measure>
+    <!-- Bar 13: Fm7 -->
+    <measure number="13">
+      <harmony><root><root-step>F</root-step></root><kind>minor-seventh</kind></harmony>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>8</duration><type>half</type><lyric><text>vas.</text></lyric></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>せか</text></lyric></note>
+      <note><pitch><step>F</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>いを</text></lyric></note>
+    </measure>
+    <!-- Bar 14: Bb7 -->
+    <measure number="14">
+      <harmony><root><root-step>B</root-step><root-alter>-1</root-alter></root><kind>dominant</kind></harmony>
+      <note><pitch><step>G</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>ゆら</text></lyric></note>
+      <note><pitch><step>F</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>す</text></lyric></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>うちら</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>の</text></lyric></note>
+    </measure>
+    <!-- Bar 15: EbMaj7 -->
+    <measure number="15">
+      <harmony><root><root-step>E</root-step><root-alter>-1</root-alter></root><kind>major-seventh</kind></harmony>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>We</text></lyric></note>
+      <note><pitch><step>D</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>are</text></lyric></note>
+      <note><pitch><step>C</step><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>One</text></lyric></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>4</duration><type>quarter</type><lyric><text>Teams!</text></lyric></note>
+    </measure>
+    <!-- Bar 16: EbMaj7 -->
+    <measure number="16">
+      <note><pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch><duration>16</duration><type>whole</type></note>
+    </measure>
+  </part>
+
+  <!-- Part 2: Bass -->
+  <part id="P2">
+    <measure number="1">
+      <attributes>
+        <divisions>4</divisions>
+        <key><fifths>-3</fifths></key>
+        <time><beats>4</beats><beat-type>4</beat-type></time>
+        <clef><sign>F</sign><line>4</line></clef>
+      </attributes>
+      <note><pitch><step>A</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>A</step><alter>-1</alter><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>A</step><alter>-1</alter><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="2">
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>F</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="3">
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="4">
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>G</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="5">
+      <note><pitch><step>F</step><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>F</step><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>F</step><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="6">
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>F</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="7">
+      <note><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="8">
+      <note><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>D</step><alter>-1</alter><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="9">
+      <note><pitch><step>A</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>A</step><alter>-1</alter><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>E</step><alter>-1</alter><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>A</step><alter>-1</alter><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="10">
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>F</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="11">
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>D</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>G</step><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="12">
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>G</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="13">
+      <note><pitch><step>F</step><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>F</step><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>C</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>F</step><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="14">
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>6</duration><type>quarter</type><dot/></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>2</duration><type>eighth</type></note>
+      <note><pitch><step>F</step><octave>3</octave></pitch><duration>4</duration><type>quarter</type></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>4</duration><type>quarter</type></note>
+    </measure>
+    <measure number="15">
+      <note><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>8</duration><type>half</type></note>
+      <note><pitch><step>B</step><alter>-1</alter><octave>2</octave></pitch><duration>8</duration><type>half</type></note>
+    </measure>
+    <measure number="16">
+      <note><pitch><step>E</step><alter>-1</alter><octave>2</octave></pitch><duration>16</duration><type>whole</type></note>
+    </measure>
+  </part>
+
+  <!-- Part 3: Drum Set (BPM 98 Shake Beat Pattern) -->
+  <part id="P3">
+    <measure number="1">
+      <attributes>
+        <divisions>4</divisions>
+        <key><fifths>0</fifths></key>
+        <time><beats>4</beats><beat-type>4</beat-type></time>
+        <clef><sign>percussion</sign><line>2</line></clef>
+      </attributes>
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="2">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="3">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="4">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="5">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="6">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="7">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="8">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="9">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="10">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="11">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="12">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="13">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="14">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="15">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+    <measure number="16">
+      <!-- Beat 1: Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 2: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <!-- Beat 3: Syncopated Kick + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>F</display-step><display-octave>4</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <!-- Beat 4: Snare + HH -->
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+      <note><chord/><unpitched><display-step>C</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type></note>
+      <note><unpitched><display-step>G</display-step><display-octave>5</display-octave></unpitched><duration>2</duration><type>eighth</type><notehead>x</notehead></note>
+    </measure>
+  </part>
+</score-partwise>
